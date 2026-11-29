@@ -2,7 +2,7 @@
 
 An independent project that uses a public randomized experiment of 64,000 retail customers to answer two decision questions: **who should receive a marketing email, and is sending it worth the cost?**
 
-> **Status: in progress (started November 2026).** All analyses and reports are complete, and all eight challenge questions are answered. Version 1.0 will be released after a final check.
+> **Version 1.0, released November 29, 2026.** All analyses and reports are complete, and all eight challenge questions are answered.
 
 ## Start here
 
@@ -38,7 +38,7 @@ The [MineThatData E-Mail Analytics and Data Mining Challenge](https://blog.minet
 
 Website visits, purchases and spend were tracked for two weeks after the campaign. See the [data dictionary](reports/data_dictionary.md) for all 12 columns.
 
-The data is not stored in this repository. [`src/download_data.py`](src/download_data.py) downloads it from the author's website and checks its dimensions.
+The data is not stored in this repository. [`src/download_data.py`](src/download_data.py) downloads it from the author's website and checks its dimensions and SHA-256 hash.
 
 ## Analysis map
 
@@ -56,20 +56,6 @@ The data is not stored in this repository. [`src/download_data.py`](src/download
 | 05 Bias demonstration | How wrong would the estimates be without random assignment? | None | [Bias demonstration](reports/05_01_bias_demonstration.md) |
 | 06 Profit and sensitivity | Is sending worth it under different cost assumptions? | 3, 4, 8 (final) | [Profit and sensitivity](reports/06_01_profit_sensitivity.md) |
 
-## Progress
-
-| Milestone | Target date | Status |
-| --- | --- | --- |
-| Project setup and data dictionary | Nov 2, 2026 | Done |
-| [Exploratory data analysis](reports/00_01_eda_summary.md) | Nov 3, 2026 | Done |
-| [Experiment validity checks](reports/00_02_experiment_validity.md) | Nov 4, 2026 | Done |
-| [Analysis plan](analysis_plan.md) | Nov 5, 2026 | Done |
-| [Average effects](reports/01_01_average_effects.md) | Nov 8, 2026 | Done |
-| [Segment effects](reports/02_01_segment_effects.md) and [email by segment](reports/02_02_email_by_segment.md) | Nov 15, 2026 | Done; its memo is merged into the final decision memo |
-| Uplift model comparison and bias demonstration | Nov 22, 2026 | Done: [uplift models](reports/04_01_uplift_models.md) and [bias demonstration](reports/05_01_bias_demonstration.md), the latter on Nov 26 |
-| Targeting rule, technical report and decision memo | Nov 26, 2026 | Done: [targeting answers](reports/03_01_targeting_rule.md), [profit and sensitivity](reports/06_01_profit_sensitivity.md), the [technical report](reports/technical_report.md) and the [decision memo](reports/decision_memo.md), the latter two on Nov 27 |
-| v1.0 release | Nov 29, 2026 | Not started |
-
 ## Known limitations
 
 - The data is from 2008, and customer behavior and email channels have changed since then.
@@ -79,7 +65,7 @@ The data is not stored in this repository. [`src/download_data.py`](src/download
 
 ## How this project was built
 
-I designed the analysis and made the final call on each methodological decision. I used Claude to write most of the code and the first drafts of the reports, and to help with statistical wording. I check results in conversation with Claude as the project progresses. [`DECISIONS.md`](DECISIONS.md) records who raised each point, and every commit that Claude helped with is marked as co-authored.
+I designed the analysis and made the final call on each methodological decision. I used Claude to write most of the code and the first drafts of the reports, and to help with statistical wording. I checked results in conversation with Claude as the project progressed. [`DECISIONS.md`](DECISIONS.md) records who raised each point, and every commit that Claude helped with is marked as co-authored.
 
 ## Repository structure
 
